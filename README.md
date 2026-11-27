@@ -11,7 +11,7 @@ Kısa Açıklama: C# Windows Forms ve OpenCV (`OpenCvSharp4`) kütüphanesi kull
 ## Kurulum ve Çalıştırma Adımları
 
 1. Bu depoyu yerel bilgisayarınıza klonlayın:
-   `git clone https://github.com/250542008-sanat/NTP-FaceRecognition.git`
+   `git clone https://github.com/250542008-sanat/YMh219-FaceRecognition.git`
 2. Proje klasöründeki `NTP_FaceRecognition.csproj` dosyasını Visual Studio ile açın.
 3. Üst araç çubuğundan çözüm platformunun **x64** olarak seçili olduğundan ve NuGet paketlerinin (`OpenCvSharp4`, `OpenCvSharp4.runtime.win`) yüklendiğinden emin olun.
 4. Uygulamayı başlatın (`F5`); ilk çalıştırmada yüz tespit modeli (`haarcascade_frontalface_default.xml`) otomatik olarak indirilecektir.
